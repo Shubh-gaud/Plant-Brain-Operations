@@ -1,0 +1,15 @@
+fastapi==0.115.0
+uvicorn==0.30.6
+python-multipart==0.0.9
+pypdf==5.9.0
+scikit-learn==1.5.2
+numpy
+httpx
+python-dotenv
+
+# --- production upgrade path (not installed in this sandbox demo) ---
+# sentence-transformers   # real embeddings instead of TF-IDF
+# qdrant-client           # real vector DB instead of in-process store
+# neo4j                   # real graph DB instead of in-memory graph
+# unstructured[pdf]       # layout-aware parsing for scanned/complex PDFs
+# pytesseract             # OCR pass for image-only PDFs
